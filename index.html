@@ -371,6 +371,59 @@ blockquote{margin:0}
 }
 .pi-arrow{flex:none;width:15px;height:15px;color:var(--gold-ink)}
 
+/* ───────── 신임 제직 명단 ───────── */
+.step-link{
+  display:inline-flex;align-items:center;gap:5px;
+  margin-top:5px;padding:4px 13px;
+  font-size:.82rem;font-weight:700;letter-spacing:.02em;line-height:1.65;
+  color:var(--olive-deep);background:var(--olive-tint);
+  border:1px solid #d8e0cf;border-radius:999px;
+  text-decoration:none;
+  transition:background .2s ease,border-color .2s ease;
+}
+.step-link:hover{background:#e4eadc;border-color:#c9d4be}
+.step-link .arr{font-size:.92em;line-height:1;color:var(--gold-ink)}
+.card.officers-card{padding:0;overflow:hidden}
+.off-year{padding:0 0 18px}
+.off-year + .off-year{border-top:1px solid var(--line)}
+.off-year-head{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 18px 9px;
+  background:linear-gradient(100deg,#4a5a42 0%,#3c4a36 100%);
+  font-family:var(--serif);font-size:1.05rem;font-weight:700;
+  letter-spacing:.02em;line-height:1.45;color:#f7f2e4;
+  border-bottom:1px solid rgba(217,193,147,.32);
+}
+.off-badge{
+  flex:none;font-family:var(--sans);font-size:.72rem;font-weight:700;
+  letter-spacing:.02em;line-height:1.7;
+  color:var(--gold-light);background:rgba(217,193,147,.13);
+  border:1px solid rgba(217,193,147,.42);border-radius:999px;padding:0 10px;
+}
+.off-group{padding:15px 18px 0}
+.off-sub{
+  display:flex;align-items:baseline;gap:7px;
+  font-size:.85rem;font-weight:700;letter-spacing:.03em;color:var(--olive-deep);
+}
+.off-sub::before{
+  content:"";align-self:center;flex:none;
+  width:5px;height:5px;border-radius:50%;background:var(--gold);
+}
+.off-count{font-size:.74rem;font-weight:600;letter-spacing:.01em;color:var(--gold-ink)}
+.off-names{
+  margin-top:8px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:7px;
+}
+.off-names li{
+  display:flex;align-items:center;justify-content:center;
+  min-height:38px;padding:5px 2px;
+  font-family:var(--serif);font-size:.95rem;font-weight:600;letter-spacing:.01em;
+  line-height:1.3;color:var(--ink);white-space:nowrap;
+  background:linear-gradient(180deg,#fcf8ee 0%,#f4eddc 100%);
+  border:1px solid #e4d9c2;border-radius:10px;
+  box-shadow:0 1px 0 rgba(184,155,106,.16);
+}
+
 /* ───────── 푸터 ───────── */
 .site-footer{
   margin-top:38px;
@@ -417,6 +470,8 @@ blockquote{margin:0}
   .card{padding-left:15px;padding-right:15px}
   .order-card{padding-left:15px;padding-right:15px}
   .pblock{padding:13px 12px 12px}
+  .off-year-head{padding-left:15px;padding-right:15px}
+  .off-group{padding-left:15px;padding-right:15px}
   .step-motto{padding:18px 15px 16px}
   .say{grid-template-columns:2.7rem minmax(0,1fr);column-gap:6px}
   .hero-date{font-size:.78rem;letter-spacing:0}
@@ -894,6 +949,7 @@ blockquote{margin:0}
               <span class="step-name">교회소식</span>
               <span class="step-who">인도자</span>
             </div>
+            <p class="step-detail"><a class="step-link" href="#new-officers">신임 제직 명단 보기 <span class="arr" aria-hidden="true">↓</span></a></p>
           </li>
 
           <li class="step">
@@ -1080,6 +1136,91 @@ blockquote{margin:0}
             </a>
           </li>
         </ul>
+      </article>
+    </section>
+
+    <!-- ══ 신임 제직 명단 ══ -->
+    <section class="section" id="new-officers" aria-labelledby="h-new-officers">
+      <header class="part-head">
+        <p class="eyebrow">New Officers</p>
+        <h2 id="h-new-officers">신임 제직 명단</h2>
+        <p class="part-meta">
+          <span>총 27명 · 교구 및 직분별</span>
+          <span class="gold">2026년 신임집사 14명 · 2025년 새가족 직분자 13명</span>
+        </p>
+      </header>
+
+      <article class="card officers-card" aria-label="신임 제직 명단">
+        <section class="off-year" aria-labelledby="off-2026">
+          <h3 class="off-year-head" id="off-2026"><span>2026년 신임집사</span><span class="off-badge">14명</span></h3>
+
+          <div class="off-group">
+            <h4 class="off-sub">1, 2교구 <span class="off-count">7명</span></h4>
+            <ul class="off-names" aria-label="1, 2교구 7명">
+              <li>김애숙</li>
+              <li>정혜진</li>
+              <li>서난희</li>
+              <li>박창구</li>
+              <li>신성호</li>
+              <li>오형률</li>
+              <li>김성철</li>
+            </ul>
+          </div>
+
+          <div class="off-group">
+            <h4 class="off-sub">3교구 <span class="off-count">3명</span></h4>
+            <ul class="off-names" aria-label="3교구 3명">
+              <li>임성규</li>
+              <li>허애자</li>
+              <li>김미애</li>
+            </ul>
+          </div>
+
+          <div class="off-group">
+            <h4 class="off-sub">4교구 <span class="off-count">4명</span></h4>
+            <ul class="off-names" aria-label="4교구 4명">
+              <li>조은미</li>
+              <li>정호성</li>
+              <li>고연석</li>
+              <li>류제건</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="off-year" aria-labelledby="off-2025">
+          <h3 class="off-year-head" id="off-2025"><span>2025년 새가족 직분자</span><span class="off-badge">13명</span></h3>
+
+          <div class="off-group">
+            <h4 class="off-sub">협동권사 <span class="off-count">3명</span></h4>
+            <ul class="off-names" aria-label="협동권사 3명">
+              <li>구향숙</li>
+              <li>이혜영</li>
+              <li>한주안</li>
+            </ul>
+          </div>
+
+          <div class="off-group">
+            <h4 class="off-sub">협동안수집사 <span class="off-count">1명</span></h4>
+            <ul class="off-names" aria-label="협동안수집사 1명">
+              <li>한주성</li>
+            </ul>
+          </div>
+
+          <div class="off-group">
+            <h4 class="off-sub">집사 <span class="off-count">9명</span></h4>
+            <ul class="off-names" aria-label="집사 9명">
+              <li>유남철</li>
+              <li>정현숙</li>
+              <li>이명순</li>
+              <li>김미선</li>
+              <li>서미숙</li>
+              <li>박옥선</li>
+              <li>윤미경</li>
+              <li>정명자</li>
+              <li>김동희</li>
+            </ul>
+          </div>
+        </section>
       </article>
     </section>
 
