@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>광양교회 주보 · 2026년 12월 27일 (제38권 52호)</title>
-<meta name="description" content="대한예수교장로회 광양교회 2026년 12월 27일 대림절 네 번째 주일 주보 — 주일예배 순서, 교회 소식, 2027년 변경사항 안내.">
+<title>광양교회 2026–2027 송구영신예배</title>
+<meta name="description" content="대한예수교장로회 광양교회 2026–2027 송구영신예배 모바일 순서지 — 1부 송구예배, 2부 영신예배, 성찬예식과 말씀카드, 기도문 전문.">
 <meta name="theme-color" content="#4e5e46">
-<meta property="og:title" content="광양교회 주보 · 2026년 12월 27일">
-<meta property="og:description" content="대림절 네 번째 주일 · “그리스도인으로 살아가기” — 이사야 61:10–62:3 · 윤영범 위임목사">
+<meta property="og:title" content="광양교회 2026–2027 송구영신예배">
+<meta property="og:description" content="“나의 앞날이 주의 손에 있사오니” (시 31:15) — 2026년 12월 31일 오후 11시 · 2027년 1월 1일 0시">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234e5e46'/%3E%3Cpath d='M32 13v38M20 27h24' stroke='%23f8f5ee' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234e5e46'/%3E%3Cpath d='M32 11c7 10 13 15 13 26a13 13 0 0 1-26 0c0-6 3-10 6-14 1 5 3 7 5 8 0-7 1-13 2-20z' fill='%23d9c193'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -20,7 +20,7 @@
   --cream-deep:#f1ebde;
   --paper:#fffdf8;
   --olive:#4e5e46;
-  --olive-deep:#394633;
+  --olive-deep:#364430;
   --sage:#6d7d63;
   --ink:#282825;
   --ink-soft:#45453f;
@@ -38,7 +38,7 @@
   --sans:"Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:62px}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
 body{
   margin:0;
   background:
@@ -54,8 +54,9 @@ body{
   text-rendering:optimizeLegibility;
 }
 a{color:inherit}
-h1,h2,h3,h4,p,dl,dd,dt,ul,ol{margin:0}
+h1,h2,h3,h4,p,dl,dd,dt,ul,ol,blockquote{margin:0}
 ul,ol{padding:0;list-style:none}
+blockquote{margin:0}
 
 .skip-link{
   position:absolute;left:-9999px;top:8px;z-index:100;
@@ -100,7 +101,7 @@ ul,ol{padding:0;list-style:none}
 .pills::-webkit-scrollbar{display:none}
 .pills a{
   flex:none;text-decoration:none;white-space:nowrap;
-  font-size:.79rem;font-weight:600;letter-spacing:.01em;
+  font-size:.8rem;font-weight:600;letter-spacing:.01em;
   color:var(--olive-deep);
   padding:5px 11px;border-radius:999px;border:1px solid transparent;
   transition:background .2s ease,color .2s ease,border-color .2s ease;
@@ -112,62 +113,68 @@ ul,ol{padding:0;list-style:none}
 .hero{
   position:relative;overflow:hidden;isolation:isolate;
   background:
-    radial-gradient(120% 90% at 50% 0%, #5b6c52 0%, #4a5a42 44%, #3a4734 100%);
+    radial-gradient(120% 90% at 50% 0%, #33402d 0%, #3f4d38 42%, #4a5a42 100%);
   color:var(--cream);
   text-align:center;
-  padding:46px 22px 36px;
+  padding:44px 22px 34px;
 }
 .hero::after{
   content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
   background:linear-gradient(90deg,transparent,rgba(217,193,147,.6),transparent);
 }
+.hero-glow{
+  position:absolute;left:50%;top:34px;transform:translateX(-50%);
+  width:340px;height:340px;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side, rgba(217,193,147,.18) 0%, rgba(217,193,147,.06) 45%, rgba(217,193,147,0) 100%);
+}
 .hero-arch{
   position:absolute;left:50%;top:0;transform:translateX(-50%);
   width:min(100%,560px);height:100%;z-index:-1;pointer-events:none;
 }
-.hero-arch path{fill:none;stroke:rgba(217,193,147,.19);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.hero-arch path{fill:none;stroke:rgba(217,193,147,.17);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.hero-flame{
+  display:block;width:26px;height:38px;margin:0 auto 10px;color:var(--gold-light);
+  filter:drop-shadow(0 0 10px rgba(217,193,147,.35));
+}
 .hero-church{
   font-family:var(--serif);font-weight:600;
   font-size:.84rem;letter-spacing:.3em;text-indent:.3em;
   color:#e7d8ba;
 }
-.hero-date{
-  margin-top:9px;font-size:.78rem;letter-spacing:.06em;font-weight:500;
-  color:rgba(248,245,238,.72);
+.hero-year{
+  margin-top:20px;
+  font-family:var(--serif);font-weight:600;
+  font-size:.95rem;letter-spacing:.26em;text-indent:.26em;
+  color:var(--gold-light);
 }
-.advent{
-  display:inline-flex;align-items:center;gap:8px;
-  margin-top:20px;padding:5px 14px 5px 12px;
-  border:1px solid rgba(217,193,147,.55);border-radius:999px;
-  background:rgba(30,40,28,.22);
-  font-size:.78rem;font-weight:500;letter-spacing:.06em;color:#f0e3c8;
-}
-.advent-dots{display:inline-flex;gap:4px}
-.advent-dots i{display:block;width:5px;height:5px;border-radius:50%;background:var(--gold-light)}
 .hero-title{
-  margin-top:22px;
-  font-family:var(--serif);font-weight:700;
-  font-size:clamp(1.95rem,8.4vw,2.5rem);
-  line-height:1.36;letter-spacing:-.01em;
+  margin-top:2px;
+  font-family:var(--serif);font-weight:800;
+  font-size:clamp(1.9rem,8.6vw,2.45rem);
+  line-height:1.34;letter-spacing:.01em;
   color:#fbf8f0;text-wrap:balance;
 }
-.hero-title .q{color:var(--gold-light);font-weight:500;display:inline-block}
-.hero-title .q.open{margin-right:-.28em}
-.hero-title .q.close{margin-left:-.28em}
-.hero-text{
-  margin-top:18px;font-size:.93rem;font-weight:500;letter-spacing:.01em;
-  color:#eadcc0;
+.hero-date{
+  margin-top:14px;font-size:.86rem;font-weight:500;letter-spacing:.02em;
+  color:rgba(248,245,238,.86);
 }
-.hero-text .paren{font-size:.86em;color:rgba(234,220,192,.78)}
-.hero-preacher{margin-top:5px;font-size:.84rem;color:rgba(248,245,238,.82)}
+.hero-verse{
+  margin-top:18px;
+  font-family:var(--serif);font-weight:600;
+  font-size:1.06rem;line-height:1.6;letter-spacing:-.005em;
+  color:#f0e3c8;text-wrap:balance;
+}
+.hero-verse .q{color:var(--gold-light);font-weight:500}
+.hero-verse .ref{display:inline-block;margin-left:2px;font-size:.86em;font-weight:500;color:rgba(234,220,192,.82)}
+.hero-preacher{margin-top:6px;font-size:.84rem;color:rgba(248,245,238,.82);letter-spacing:.02em}
 .hero-times{
-  margin-top:26px;
-  display:grid;grid-template-columns:repeat(3,1fr);
+  margin-top:24px;
+  display:grid;grid-template-columns:repeat(2,1fr);
   background:rgba(248,245,238,.07);
   border:1px solid rgba(217,193,147,.27);
   border-radius:16px;overflow:hidden;
 }
-.hero-times li{position:relative;padding:12px 4px 11px;text-align:center}
+.hero-times li{position:relative;padding:12px 6px 11px;text-align:center}
 .hero-times li + li::before{
   content:"";position:absolute;left:0;top:13px;bottom:13px;width:1px;
   background:rgba(217,193,147,.22);
@@ -175,39 +182,35 @@ ul,ol{padding:0;list-style:none}
 .ht-part{display:block;font-size:.68rem;font-weight:600;letter-spacing:.16em;color:var(--gold-light)}
 .ht-time{
   display:block;margin-top:2px;
-  font-family:var(--serif);font-weight:700;font-size:.98rem;
+  font-family:var(--serif);font-weight:700;font-size:1rem;
   color:#fbf8f0;white-space:nowrap;
 }
-.ht-name{display:block;margin-top:2px;font-size:.68rem;color:rgba(248,245,238,.74);white-space:nowrap}
+.ht-name{display:block;margin-top:2px;font-size:.7rem;color:rgba(248,245,238,.74);white-space:nowrap}
 
 /* ───────── 공통 섹션 / 카드 ───────── */
 .section{padding:34px 20px 4px}
-.sec-head{margin-bottom:16px}
 .eyebrow{
-  font-size:.68rem;font-weight:700;letter-spacing:.24em;
-  color:var(--gold-ink);text-transform:uppercase;margin-bottom:6px;
+  font-size:.68rem;font-weight:700;letter-spacing:.2em;
+  color:var(--gold-ink);margin-bottom:6px;
 }
-.sec-head h2{
+.part-head{margin-bottom:16px}
+.part-head h2{
   display:flex;align-items:center;gap:12px;
-  font-family:var(--serif);font-size:1.6rem;font-weight:700;
+  font-family:var(--serif);font-size:1.66rem;font-weight:800;
   letter-spacing:-.01em;color:var(--ink);line-height:1.3;
 }
-.sec-head h2::after{
+.part-head h2::after{
   content:"";flex:1;height:1px;min-width:24px;
   background:linear-gradient(90deg,var(--gold),rgba(184,155,106,0));
 }
-.sec-sub{margin-top:6px;font-size:.86rem;color:var(--muted)}
-
-.subhead{
-  display:flex;align-items:center;gap:8px;
-  margin:28px 0 11px;
-  font-family:var(--serif);font-size:1.06rem;font-weight:700;
-  color:var(--olive-deep);letter-spacing:-.005em;line-height:1.4;
+.part-meta{margin-top:9px;display:flex;flex-wrap:wrap;gap:6px}
+.part-meta span{
+  display:inline-flex;align-items:center;
+  font-size:.79rem;font-weight:600;letter-spacing:.01em;line-height:1.7;
+  color:var(--olive-deep);background:var(--olive-tint);
+  border:1px solid #dfe5d8;border-radius:999px;padding:1px 11px;
 }
-.subhead::before{
-  content:"";flex:none;width:6px;height:6px;border-radius:50%;
-  background:var(--gold);transform:translateY(-1px);
-}
+.part-meta span.gold{color:var(--gold-ink);background:var(--gold-tint);border-color:#e6d9bf}
 .card{
   background:var(--paper);
   border:1px solid var(--line);
@@ -215,380 +218,178 @@ ul,ol{padding:0;list-style:none}
   padding:18px 18px 16px;
   box-shadow:var(--shadow);
 }
-.card-head{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;
-  margin-bottom:6px;
-}
-.card-head h3{font-family:var(--serif);font-size:1.14rem;font-weight:700;color:var(--ink);line-height:1.4}
-.pill-soft{
-  flex:none;font-size:.72rem;font-weight:600;letter-spacing:.03em;
-  color:var(--olive);background:var(--olive-tint);
-  border-radius:999px;padding:2px 9px;white-space:nowrap;
-}
-.pill-gold{
-  flex:none;font-size:.72rem;font-weight:700;letter-spacing:.06em;
-  color:#f6ecd7;background:var(--olive);
-  border-radius:999px;padding:2px 10px;white-space:nowrap;
-}
-hr.soft{border:0;height:1px;background:var(--line-soft);margin:16px 0}
+.order-card{padding:6px 18px 8px}
 
-/* ───────── 주일예배 순서 ───────── */
+/* ───────── 순서 목록 ───────── */
 .order{display:block}
-.ord{
-  display:grid;
-  grid-template-columns:1.15rem 1fr auto;
-  column-gap:.15rem;align-items:baseline;
-  padding:.6rem 0;
+.step{
+  padding:13px 0 12px;
   border-bottom:1px dashed var(--line);
 }
-.ord:last-child{border-bottom:0}
-.stand{grid-column:1;font-size:.82rem;font-weight:700;color:var(--gold-ink);line-height:1.5}
-.oname{grid-column:2;font-size:.95rem;font-weight:700;color:var(--ink);letter-spacing:.01em}
-.owho{
-  grid-column:3;justify-self:end;
-  font-size:.76rem;font-weight:600;color:var(--olive);
+.step:last-child{border-bottom:0;padding-bottom:4px}
+.step-head{
+  display:grid;grid-template-columns:1.5rem minmax(0,1fr) auto;
+  column-gap:.2rem;align-items:baseline;
+}
+.step-no{
+  font-family:var(--serif);font-size:.8rem;font-weight:700;
+  color:var(--gold-ink);line-height:1.6;
+}
+.step-name{
+  font-size:.97rem;font-weight:700;color:var(--ink);letter-spacing:.01em;line-height:1.55;
+}
+.step-who{
+  justify-self:end;
+  font-size:.73rem;font-weight:600;color:var(--olive);
   background:var(--olive-tint);border-radius:999px;
-  padding:1px 8px;white-space:nowrap;line-height:1.6;
+  padding:1px 9px;white-space:nowrap;line-height:1.65;
 }
-.odetail{
-  grid-column:2 / -1;margin-top:2px;
-  font-size:.87rem;color:var(--muted);line-height:1.55;
+.step-detail{
+  margin:2px 0 0 1.7rem;
+  font-size:.85rem;color:var(--muted);line-height:1.6;
 }
-.odetail .dim{font-size:.94em;color:var(--muted)}
-.odetail-list{color:var(--ink-soft)}
-.odetail-list i{font-style:normal;color:var(--gold);margin:0 .15em}
-.inline-link{
-  color:var(--olive);font-weight:600;text-decoration:none;
-  border-bottom:1px solid rgba(78,94,70,.35);
+.step-detail .paren{color:var(--muted)}
+
+/* ───────── 기도·교독 본문 블록 ───────── */
+.pblock{
+  margin:11px 0 2px;
+  padding:15px 15px 14px;
+  background:linear-gradient(180deg,#f7f1e3 0%,#f1e9d7 100%);
+  border:1px solid #e2d6bc;border-radius:14px;
+  font-family:var(--serif);font-weight:500;
+  font-size:.96rem;line-height:1.95;letter-spacing:-.003em;
+  color:#34342e;
+  scroll-margin-top:76px;
 }
-.ord-sermon{
-  grid-template-columns:1fr auto;
-  margin:.55rem 0;
-  padding:13px 14px 12px;
+.pblock::before{
+  content:"";display:block;width:32px;height:2px;margin-bottom:10px;
+  background:var(--gold);border-radius:2px;
+}
+.ptext{font-family:inherit;font-weight:inherit;font-size:inherit;line-height:inherit}
+.say{
+  display:grid;grid-template-columns:2.95rem minmax(0,1fr);column-gap:8px;align-items:start;
+}
+.say + .say{margin-top:8px}
+.say + .ptext,.ptext + .say{margin-top:8px}
+.role{
+  display:inline-block;text-align:center;
+  font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.02em;
+  line-height:1.5;color:var(--olive-deep);
+  background:rgba(78,94,70,.1);border:1px solid rgba(78,94,70,.14);
+  border-radius:6px;padding:2px 0;margin-top:.44em;white-space:nowrap;
+}
+.say .txt{min-width:0}
+.ref{
+  font-size:.86em;font-weight:600;color:var(--gold-ink);white-space:nowrap;
+}
+.pnote{
+  margin-top:9px;
+  font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.01em;
+  color:var(--gold-ink);
+}
+
+/* ───────── 말씀선포 강조 ───────── */
+.step-sermon{
+  margin:8px 0;
+  padding:15px 15px 14px;
   background:linear-gradient(135deg,#52634a 0%,#465540 100%);
   border:1px solid rgba(217,193,147,.3);
+  border-bottom:1px solid rgba(217,193,147,.3);
   border-radius:14px;
   box-shadow:0 8px 18px rgba(57,70,51,.16);
 }
-.ord-sermon .oname{grid-column:1;color:#e7d8ba;font-size:.78rem;font-weight:600;letter-spacing:.08em}
-.ord-sermon .owho{grid-column:2;color:#fbf8f0;background:rgba(248,245,238,.14);border:1px solid rgba(217,193,147,.3)}
-.ord-sermon .odetail{
-  grid-column:1 / -1;margin-top:4px;
-  font-family:var(--serif);font-weight:700;font-size:1.16rem;
+.step-sermon + .step{border-top:0}
+.step-sermon .step-no{color:var(--gold-light)}
+.step-sermon .step-name{color:#e7d8ba;font-size:.8rem;font-weight:600;letter-spacing:.08em}
+.step-sermon .step-who{
+  color:#fbf8f0;background:rgba(248,245,238,.14);
+  border:1px solid rgba(217,193,147,.3);
+}
+.sermon-title{
+  margin-top:5px;
+  font-family:var(--serif);font-weight:700;font-size:1.18rem;
   line-height:1.45;color:#fbf8f0;letter-spacing:-.005em;
 }
-.legend{
-  display:flex;align-items:center;gap:6px;
-  margin-top:10px;padding-top:10px;border-top:1px solid var(--line-soft);
-  font-size:.78rem;color:var(--muted);
-}
-.legend .stand-inline{color:var(--gold-ink);font-weight:700}
+.sermon-title .q{color:var(--gold-light);font-weight:500}
 
-/* ───────── 고백의 기도 ───────── */
-.prayer-card{
-  position:relative;
-  margin-top:14px;padding:24px 20px 24px;
-  background:linear-gradient(180deg,#f7f1e3 0%,#f1e9d7 100%);
-  border:1px solid #e2d6bc;border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  scroll-margin-top:6px;
-}
-.prayer-card::before{
-  content:"";position:absolute;left:20px;top:0;width:46px;height:3px;
-  background:var(--gold);border-radius:0 0 3px 3px;
-}
-.prayer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
-.prayer-head h3{font-family:var(--serif);font-size:1.14rem;font-weight:700;color:var(--olive-deep)}
-.prayer-head .pill-soft{background:rgba(78,94,70,.1);color:var(--olive-deep)}
-.prayer-text{
-  font-family:var(--serif);font-weight:500;
-  font-size:1.01rem;line-height:2.02;letter-spacing:-.003em;
-  color:#34342e;text-align:left;
-}
-
-/* ───────── 주일오후 · 수요 · 금요예배 ───────── */
-.mid-list{display:grid;gap:14px}
-.mid-card{padding-top:16px;border-top:3px solid var(--c,var(--olive))}
-.mid-olive{--c:var(--olive)}
-.mid-sage{--c:var(--sage)}
-.mid-gold{--c:var(--gold)}
-.mid-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
-.mid-head h4{font-family:var(--serif);font-size:1.14rem;font-weight:700;color:var(--ink)}
-.mid-note{font-size:.74rem;font-weight:600;letter-spacing:.04em;color:var(--muted)}
-.kv{display:block}
-.kv > div{
-  display:grid;grid-template-columns:3.4em 1fr;column-gap:10px;
-  align-items:baseline;
-  padding:6px 0;border-bottom:1px dashed var(--line-soft);
-}
-.kv > div:last-child{border-bottom:0;padding-bottom:0}
-.kv > div:first-child{padding-top:0}
-.kv dt{font-size:.79rem;font-weight:600;letter-spacing:.04em;color:var(--olive)}
-.kv dd{font-size:.92rem;color:var(--ink-soft);line-height:1.6}
-.kv dd.dd-title{font-family:var(--serif);font-weight:600;font-size:.98rem;color:var(--ink)}
-.friday-theme{
-  margin:8px 0 12px;
-  font-family:var(--serif);font-weight:700;font-size:1.16rem;line-height:1.6;
-  color:var(--ink);letter-spacing:-.005em;
-}
-.friday-date{
-  display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 6px;
-  font-size:.84rem;color:var(--ink-soft);
-  background:var(--gold-tint);border:1px solid #e6d9bf;
-  border-radius:10px;padding:6px 12px;
-}
-.friday-date strong{color:var(--gold-ink);font-weight:700}
-
-/* ───────── 교회 소식 ───────── */
-.news-stack{display:grid;gap:14px}
-.news-card{padding:18px 18px 14px}
-.news-cat{
-  display:flex;align-items:center;gap:8px;
-  margin-bottom:8px;
-  font-family:var(--serif);font-size:1.08rem;font-weight:700;color:var(--ink);line-height:1.4;
-}
-.news-cat::before{
-  content:"";flex:none;width:7px;height:7px;border-radius:2px;
-  background:var(--gold);transform:rotate(45deg) translateY(-1px);
-}
-.news-list > li{
-  position:relative;
-  padding:7px 0 7px 14px;
-  border-top:1px solid var(--line-soft);
-}
-.news-list > li:first-child{border-top:0;padding-top:3px}
-.news-list > li::before{
-  content:"";position:absolute;left:0;top:15px;
-  width:5px;height:5px;border-radius:50%;background:var(--sage);opacity:.8;
-}
-.news-list > li:first-child::before{top:11px}
-.ni-title{font-size:.94rem;font-weight:600;color:var(--ink);line-height:1.55}
-.ni-body{margin-top:2px;font-size:.87rem;color:var(--ink-soft);line-height:1.62}
-.ni-note{color:var(--muted)}
-.ni-line{display:block}
-.lbl{
-  display:inline-block;margin-right:5px;padding:0 5px;
-  font-size:.73rem;font-weight:600;line-height:1.55;
-  color:var(--olive);background:var(--olive-tint);border-radius:4px;
-  vertical-align:1px;
-}
-.news-split{display:grid;gap:14px}
-.obit-mark{color:var(--gold-ink);font-weight:600;margin-right:2px}
-.obit-item{padding:3px 0 4px}
-.obit-item + .obit-item{border-top:1px dashed var(--line-soft);margin-top:6px;padding-top:8px}
-.obit-tag{
-  display:inline-block;margin-bottom:6px;
-  font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--gold-ink);
-}
-.obit-name{font-size:.94rem;font-weight:600;color:var(--ink);line-height:1.55;margin-bottom:2px}
-.obit-name .date{font-weight:500;font-size:.86rem;color:var(--muted);margin-left:4px}
-
-.family-card{
-  background:linear-gradient(135deg,#f3f5ef 0%,#eef1ea 100%);
-  border:1px solid #dbe2d3;
-  padding:18px;
-}
-.family-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.family-no{font-size:.78rem;font-weight:700;letter-spacing:.06em;color:var(--gold-ink)}
-.family-name{
-  margin-top:8px;
-  font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--olive-deep);line-height:1.35;
-}
-.family-meta{
-  margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;
-}
-.family-meta li{
-  display:inline-flex;align-items:center;gap:6px;
-  font-size:.82rem;color:var(--ink-soft);
-  background:rgba(255,253,248,.8);border:1px solid #dde3d6;
-  border-radius:8px;padding:3px 9px;line-height:1.5;
-}
-.family-meta li span{font-size:.72rem;font-weight:600;color:var(--olive);letter-spacing:.03em}
-
-.vote-list{counter-reset:vote;display:grid;gap:0}
-.vote-list > li{
-  position:relative;padding:10px 0 10px 30px;
-  border-top:1px solid var(--line-soft);counter-increment:vote;
-}
-.vote-list > li:first-child{border-top:0;padding-top:3px}
-.vote-list > li::before{
-  content:counter(vote);
-  position:absolute;left:0;top:11px;
-  width:21px;height:21px;border-radius:50%;
-  display:grid;place-items:center;
-  font-family:var(--serif);font-size:.76rem;font-weight:700;
-  color:var(--olive-deep);background:var(--gold-tint);border:1px solid #e2d3b4;
-}
-.vote-list > li:first-child::before{top:4px}
-
-/* ───────── 2027년 변경사항 ───────── */
-.change-panel{
+/* ───────── 새해의 표어 강조 카드 ───────── */
+.step-motto{
+  margin:8px 0;
+  padding:20px 18px 18px;
+  background:radial-gradient(130% 110% at 0% 0%, #5c6d53 0%, #4a5a42 46%, #374431 100%);
+  border:1px solid rgba(217,193,147,.42);
+  border-radius:18px;
+  box-shadow:0 14px 30px rgba(45,58,40,.22);
   position:relative;overflow:hidden;isolation:isolate;
-  background:radial-gradient(130% 100% at 0% 0%, #5c6d53 0%, #4a5a42 46%, #374431 100%);
-  color:var(--cream);
-  border-radius:24px;
-  padding:28px 20px 22px;
-  box-shadow:0 18px 40px rgba(45,58,40,.24);
 }
-.change-panel::before{
-  content:"";position:absolute;right:-56px;top:-56px;width:190px;height:190px;
+.step-motto::before{
+  content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;
   border:1px solid rgba(217,193,147,.16);border-radius:50%;z-index:-1;
 }
-.change-panel::after{
-  content:"";position:absolute;right:-26px;top:-26px;width:120px;height:120px;
-  border:1px solid rgba(217,193,147,.13);border-radius:50%;z-index:-1;
+.step-motto .step-no{color:var(--gold-light)}
+.step-motto .step-name{
+  font-family:var(--serif);font-size:1rem;font-weight:700;letter-spacing:.08em;color:#e7d8ba;
 }
-.change-eyebrow{font-size:.68rem;font-weight:700;letter-spacing:.24em;color:var(--gold-light);margin-bottom:6px}
-.change-panel h2{
-  font-family:var(--serif);font-size:1.55rem;font-weight:700;color:#fbf8f0;line-height:1.35;
+.step-motto .step-who{
+  color:#fbf8f0;background:rgba(248,245,238,.14);
+  border:1px solid rgba(217,193,147,.3);
 }
-.change-sub{margin-top:5px;font-size:.85rem;color:rgba(248,245,238,.76)}
-.change-list{margin-top:20px;display:grid;gap:10px}
-.ch-item{
-  display:flex;gap:12px;align-items:flex-start;
-  padding:14px 14px 13px;
-  background:rgba(248,245,238,.065);
-  border:1px solid rgba(217,193,147,.24);
-  border-radius:14px;
+.motto{margin-top:12px;text-align:center}
+.motto-text{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(1.28rem,5.6vw,1.5rem);line-height:1.58;letter-spacing:-.01em;
+  color:#fbf8f0;text-wrap:balance;
 }
-.ch-num{
-  flex:none;width:30px;height:30px;margin-top:1px;
-  display:grid;place-items:center;border-radius:50%;
-  background:var(--gold-light);color:#33402d;
-  font-family:var(--serif);font-size:.82rem;font-weight:700;
+.motto-text .q{color:var(--gold-light);font-weight:500}
+.motto-ref{
+  margin-top:12px;padding-top:10px;
+  border-top:1px solid rgba(217,193,147,.28);
+  font-size:.84rem;font-weight:600;letter-spacing:.04em;color:#e7d8ba;
 }
-.ch-body{min-width:0}
-.ch-item h3{
-  font-family:var(--sans);font-size:.96rem;font-weight:700;letter-spacing:.01em;
-  color:#fbf8f0;line-height:1.52;
-}
-.ch-item p{margin-top:3px;font-size:.85rem;line-height:1.65;color:rgba(248,245,238,.82)}
-.ch-item p strong{color:#f1dfb9;font-weight:700}
-.ch-item p .was{
-  color:rgba(248,245,238,.55);
-  text-decoration:line-through;text-decoration-color:rgba(248,245,238,.4);
-}
-.ch-item p .arrow{color:var(--gold-light);font-weight:600;margin:0 2px}
-.ch-line{display:block}
 
-/* ───────── 안내 (봉사 · 헌금 · 선교) ───────── */
-.duty{padding:0}
-.duty h4{
-  font-family:var(--sans);font-size:.86rem;font-weight:700;letter-spacing:.05em;
-  color:var(--gold-ink);margin-bottom:7px;
+/* ───────── 기도문 모음 ───────── */
+.prayer-index{padding:4px 18px}
+.prayer-index li + li{border-top:1px dashed var(--line)}
+.prayer-index a{
+  display:flex;align-items:center;gap:10px;
+  padding:12px 0;text-decoration:none;
 }
-.kv.duty > div{grid-template-columns:7.4em 1fr}
-.kv.duty > div{column-gap:8px}
-.kv.duty dt{font-size:.79rem;letter-spacing:.01em;white-space:nowrap}
+.pi-body{min-width:0;flex:1}
+.pi-name{
+  display:block;font-family:var(--serif);font-size:.99rem;font-weight:700;
+  color:var(--ink);line-height:1.45;
+}
+.pi-preview{
+  display:block;margin-top:1px;
+  font-size:.8rem;color:var(--muted);line-height:1.5;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.pi-part{
+  flex:none;font-size:.7rem;font-weight:600;letter-spacing:.02em;
+  color:var(--olive);background:var(--olive-tint);
+  border-radius:999px;padding:1px 8px;white-space:nowrap;line-height:1.65;
+}
+.pi-arrow{flex:none;width:15px;height:15px;color:var(--gold-ink)}
 
-.privacy-card{
-  display:flex;gap:14px;align-items:flex-start;
-  background:linear-gradient(135deg,#eef1ea 0%,#e8ede3 100%);
-  border:1px solid #d6dfcd;
-  border-radius:var(--radius);
-  padding:20px 18px 20px;
-  box-shadow:var(--shadow);
-}
-.privacy-mark{
-  flex:none;width:38px;height:38px;border-radius:50%;
-  display:grid;place-items:center;
-  background:var(--olive);color:var(--cream);
-}
-.privacy-mark svg{width:18px;height:18px}
-.privacy-body{min-width:0}
-.privacy-body h4{font-family:var(--serif);font-size:1.02rem;font-weight:700;color:var(--olive-deep);line-height:1.5}
-.privacy-body p{margin-top:6px;font-size:.88rem;line-height:1.7;color:var(--ink-soft)}
-.home-link{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;
-  margin-top:13px;padding:10px 14px;
-  background:var(--olive);color:var(--cream);text-decoration:none;
-  border-radius:12px;
-  box-shadow:0 6px 16px rgba(57,70,51,.18);
-  transition:background .2s ease;
-}
-.home-link:hover{background:var(--olive-deep)}
-.home-link-text{display:flex;flex-direction:column;min-width:0}
-.home-link-label{font-size:.88rem;font-weight:700;line-height:1.45}
-.home-link-url{font-size:.74rem;letter-spacing:.01em;color:#e9dcc2;line-height:1.5}
-.home-link > svg{flex:none;width:16px;height:16px;color:#e9dcc2}
-
-details.mission{
-  background:var(--paper);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  overflow:hidden;
-}
-details.mission summary{
-  list-style:none;cursor:pointer;
-  display:flex;align-items:center;gap:12px;
-  padding:16px 18px;
-}
-details.mission summary::-webkit-details-marker{display:none}
-details.mission summary::marker{content:""}
-.ms-icon{
-  flex:none;width:34px;height:34px;border-radius:50%;
-  display:grid;place-items:center;
-  background:var(--gold-tint);color:var(--gold-ink);
-  border:1px solid #e3d4b8;
-}
-.ms-icon svg{width:16px;height:16px}
-.ms-text{display:block;min-width:0}
-.ms-text strong{display:block;font-family:var(--serif);font-size:1.02rem;font-weight:700;color:var(--ink);line-height:1.45}
-.ms-text small{display:block;margin-top:2px;font-size:.76rem;color:var(--muted);line-height:1.5}
-.chev{flex:none;margin-left:auto;width:18px;height:18px;color:var(--olive);transition:transform .25s ease}
-details.mission[open] .chev{transform:rotate(180deg)}
-.mission-body{
-  padding:4px 18px 20px;
-  border-top:1px solid var(--line-soft);
-}
-.m-group{padding-top:16px}
-.m-group h4{
-  font-family:var(--sans);font-size:.84rem;font-weight:700;letter-spacing:.05em;
-  color:var(--gold-ink);margin-bottom:8px;
-}
-.m-list{display:flex;flex-wrap:wrap;gap:6px}
-.m-list li{
-  font-size:.82rem;line-height:1.45;color:var(--ink-soft);
-  background:var(--olive-tint);border:1px solid #dfe5d8;
-  border-radius:8px;padding:3px 9px;
-}
-.m-list li small{font-size:.92em;color:var(--muted)}
-
-/* ───────── 푸터: 섬기는 분들 ───────── */
+/* ───────── 푸터 ───────── */
 .site-footer{
   margin-top:38px;
   background:#f1ebde;
   border-top:1px solid var(--line);
-  padding:34px 20px calc(76px + env(safe-area-inset-bottom));
+  padding:32px 20px calc(76px + env(safe-area-inset-bottom));
 }
-.site-footer .sec-head{margin-bottom:14px}
-.staff-card{
-  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
-  padding:18px;box-shadow:var(--shadow);
-}
-.staff-sub{
-  font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--gold-ink);margin-bottom:6px;
-}
-.staff{display:block}
-.staff > div{
-  display:grid;grid-template-columns:5.6em 1fr;column-gap:10px;align-items:baseline;
-  padding:5px 0;border-bottom:1px dashed var(--line-soft);
-}
-.staff > div:last-child{border-bottom:0}
-.staff dt{font-size:.79rem;font-weight:600;letter-spacing:.02em;color:var(--olive);white-space:nowrap}
-.staff dd{font-size:.89rem;color:var(--ink-soft);line-height:1.65}
-.staff dd small{font-size:.92em;color:var(--muted)}
-.footer-info{margin-top:24px;text-align:center}
+.footer-info{text-align:center}
+.footer-flame{display:block;width:18px;height:26px;margin:0 auto 8px;color:var(--gold)}
 .footer-church{font-family:var(--serif);font-weight:700;font-size:1.02rem;color:var(--olive-deep);letter-spacing:.02em}
 .footer-addr{margin-top:4px;font-size:.84rem;color:var(--muted)}
 .footer-web{margin-top:4px;font-size:.86rem}
-.footer-web a{color:var(--olive);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(78,94,70,.35)}
+.footer-web a,.past-link a{color:var(--olive);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(78,94,70,.35)}
 .sample-note{
-  margin:18px auto 0;max-width:400px;
+  margin:16px auto 0;max-width:400px;
   padding-top:12px;border-top:1px solid var(--line);
   font-size:.72rem;line-height:1.65;color:var(--muted);
 }
+.past-link{margin-top:12px;font-size:.78rem}
 
 /* ───────── 맨 위로 ───────── */
 .to-top{
@@ -610,15 +411,17 @@ details.mission[open] .chev{transform:rotate(180deg)}
 @media (max-width:380px){
   .topbar-in{padding:8px 12px;gap:6px}
   .brand{font-size:.95rem}
-  .pills a{font-size:.75rem;padding:4px 9px}
+  .pills a{font-size:.76rem;padding:4px 9px}
   .section{padding-left:16px;padding-right:16px}
   .hero{padding-left:16px;padding-right:16px}
   .card{padding-left:15px;padding-right:15px}
-  .hero-times .ht-time{font-size:.9rem}
-  .hero-times .ht-name{font-size:.63rem}
-  .kv.duty > div{grid-template-columns:6.8em 1fr}
-  .kv.duty dt{font-size:.75rem}
-  .privacy-card{padding:18px 15px;gap:11px}
+  .order-card{padding-left:15px;padding-right:15px}
+  .pblock{padding:13px 12px 12px}
+  .step-motto{padding:18px 15px 16px}
+  .say{grid-template-columns:2.7rem minmax(0,1fr);column-gap:6px}
+  .hero-date{font-size:.78rem;letter-spacing:0}
+  .hero-times .ht-time{font-size:.92rem}
+  .hero-times .ht-name{font-size:.66rem}
   .site-footer{padding-left:16px;padding-right:16px}
 }
 
@@ -636,608 +439,675 @@ details.mission[open] .chev{transform:rotate(180deg)}
   <!-- 상단 고정 내비게이션 -->
   <header class="topbar">
     <div class="topbar-in">
-      <a class="brand" href="#worship" aria-label="광양교회 주보 맨 위로">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M6.5 9h11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <a class="brand" href="#top" aria-label="광양교회 송구영신예배 순서지 맨 위로">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.6 3.8 5 5.8 5 9.6a5 5 0 0 1-10 0c0-2.3 1.1-3.9 2.3-5.4.4 1.9 1.1 2.7 1.9 3.1 0-2.7.4-5 .8-7.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         <span>광양교회</span>
       </a>
-      <nav class="pills" aria-label="주보 바로가기">
-        <a href="#worship" data-target="worship" class="active" aria-current="true">예배</a>
-        <a href="#news" data-target="news">소식</a>
-        <a href="#change" data-target="change">2027 변경</a>
-        <a href="#guide" data-target="guide">안내</a>
+      <nav class="pills" aria-label="순서지 바로가기">
+        <a href="#songgu" data-target="songgu" class="active" aria-current="true">송구</a>
+        <a href="#yeongsin" data-target="yeongsin">영신</a>
+        <a href="#seongchan" data-target="seongchan">성찬</a>
+        <a href="#prayers" data-target="prayers">기도문</a>
       </nav>
     </div>
   </header>
 
   <!-- 히어로 -->
-  <header class="hero" id="worship">
+  <header class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
     <svg class="hero-arch" viewBox="0 0 400 520" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
-      <path d="M62 520 V212 C62 138 122 78 200 78 C278 78 338 138 338 212 V520"/>
-      <path d="M92 520 V216 C92 154 140 106 200 106 C260 106 308 154 308 216 V520"/>
-      <path d="M200 144 V238 M176 172 H224"/>
+      <path d="M46 520 V214 C46 128 112 62 200 62 C288 62 354 128 354 214 V520"/>
+      <path d="M80 520 V218 C80 148 134 96 200 96 C266 96 320 148 320 218 V520"/>
+    </svg>
+    <svg class="hero-flame" viewBox="0 0 40 56" aria-hidden="true">
+      <path d="M20 4c6.5 9.5 12 14.5 12 25.5a12 12 0 0 1-24 0c0-5.5 2.4-9 5.4-12.6 1 4.2 2.8 6.4 4.8 7.4 0-7 .4-13 1.8-20.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M20 30.5c2.3 3 4.2 4.9 4.2 8.3a4.2 4.2 0 0 1-8.4 0c0-3.4 1.9-5.3 4.2-8.3z" fill="currentColor" opacity=".9"/>
     </svg>
     <p class="hero-church">대한예수교장로회 광양교회</p>
-    <p class="hero-date">2026년 12월 27일 (제38권 52호)</p>
-    <p class="advent">
-      <span class="advent-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      대림절 네 번째 주일
-    </p>
-    <h1 class="hero-title"><span class="q open">“</span>그리스도인으로<br>살아가기<span class="q close">”</span></h1>
-    <p class="hero-text">이사야 61:10–62:3 <span class="paren">(구.1043)</span></p>
-    <p class="hero-preacher">설교 · 윤영범 위임목사</p>
-    <ul class="hero-times" aria-label="주일예배 시간">
+    <p class="hero-year">2026–2027</p>
+    <h1 class="hero-title">송구영신예배</h1>
+    <p class="hero-date">2026년 12월 31일 오후 11시 · 2027년 1월 1일 0시</p>
+    <p class="hero-verse"><span class="q">“</span>나의 앞날이 주의 손에 있사오니<span class="q">”</span> <span class="ref">(시 31:15)</span></p>
+    <p class="hero-preacher">인도: 윤영범 목사</p>
+    <ul class="hero-times" aria-label="예배 시간">
       <li>
-        <span class="ht-part">1부</span>
-        <span class="ht-time">오전 7:30</span>
-        <span class="ht-name">김야곱 목사</span>
+        <span class="ht-part">1부 · 송구예배</span>
+        <span class="ht-time">12월 31일 오후 11시</span>
+        <span class="ht-name">인도: 윤영범 목사</span>
       </li>
       <li>
-        <span class="ht-part">2부</span>
-        <span class="ht-time">오전 9:00</span>
-        <span class="ht-name">이경주 목사</span>
-      </li>
-      <li>
-        <span class="ht-part">3부</span>
-        <span class="ht-time">오전 11:00</span>
-        <span class="ht-name">윤영범 위임목사</span>
+        <span class="ht-part">2부 · 영신예배</span>
+        <span class="ht-time">1월 1일 0시</span>
+        <span class="ht-name">인도: 윤영범 목사</span>
       </li>
     </ul>
   </header>
 
   <main id="main">
 
-    <!-- ══════════ 주일예배 ══════════ -->
-    <section class="section" aria-labelledby="h-worship">
-      <div class="sec-head">
-        <p class="eyebrow">Sunday Worship</p>
-        <h2 id="h-worship">주일예배</h2>
-        <p class="sec-sub">1부 오전 7:30 · 2부 오전 9:00 · 3부 오전 11:00</p>
-      </div>
+    <!-- ══════════ 1부 송구예배 (소책자 1~2쪽) ══════════ -->
+    <section class="section" id="songgu" aria-labelledby="h-songgu">
+      <header class="part-head">
+        <p class="eyebrow">Part 1 · 2026. 12. 31</p>
+        <h2 id="h-songgu">1부 송구예배</h2>
+        <p class="part-meta">
+          <span>2026년 12월 31일 오후 11시</span>
+          <span class="gold">인도: 윤영범 목사</span>
+        </p>
+      </header>
 
-      <article class="card order-card" aria-labelledby="h-order">
-        <header class="card-head">
-          <h3 id="h-order">주일예배 순서</h3>
-          <span class="pill-soft">1 · 2 · 3부</span>
-        </header>
+      <article class="card order-card" aria-label="1부 송구예배 순서">
         <ol class="order">
-          <li class="ord">
-            <span class="stand" aria-hidden="true">※</span>
-            <span class="oname">입례송</span>
-            <span class="owho">다같이</span>
-            <span class="odetail">620장 <span class="dim">(1절)</span></span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">1</span>
+              <span class="step-name">찬송의 꽃다발 드리기</span>
+              <span class="step-who">인도자</span>
+            </div>
+            <p class="step-detail">찬양단과 함께 온 교회가 감사와 기쁨의 찬양을 드린다 (가족은 함께 앉는다)</p>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true">※</span>
-            <span class="oname">예배의 부름</span>
-            <span class="owho">인도자</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">2</span>
+              <span class="step-name">소등</span>
+              <span class="step-who">맡은이</span>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true">※</span>
-            <span class="oname">기원</span>
-            <span class="owho">인도자</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">3</span>
+              <span class="step-name">강단점화</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">강단에서 회중석으로</p>
+            <div class="pblock" id="p-gangdan">
+              <p class="say"><span class="role">인도자</span><span class="txt">“빛이 어둠에 비치되 어둠이 깨닫지 못하더라” <span class="ref">(요 1:5)</span></span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">“주께서 나의 등불을 켜심이여 여호와 내 하나님이 내 흑암을 밝히시리이다” <span class="ref">(시 18:28)</span></span></p>
+              <p class="pnote">※ 각자의 초에 불을 켜 주세요</p>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true">※</span>
-            <span class="oname">경배찬송</span>
-            <span class="owho">다같이</span>
-            <span class="odetail">79장</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">4</span>
+              <span class="step-name">예배의 부름</span>
+              <span class="step-who">인도자</span>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">성시교독</span>
-            <span class="owho">다같이</span>
-            <span class="odetail">64번 <span class="dim">(시편 148편)</span></span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">5</span>
+              <span class="step-name">찬양대 송영</span>
+              <span class="step-who">찬양대</span>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">고백의 기도</span>
-            <span class="owho">다같이</span>
-            <span class="odetail"><a class="inline-link" href="#prayer">기도문 전문 보기 ↓</a></span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">6</span>
+              <span class="step-name">회개의 찬송</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">274장 / 나 행한 것 죄뿐이니</p>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">사죄의 말씀</span>
-            <span class="owho">인도자</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">7</span>
+              <span class="step-name">참회기도</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <div class="pblock" id="p-chamhoe">
+              <p class="ptext">자비로우신 하나님 아버지! 지난 한 해 저희 손에 맡겨 주신 것들을 돌아보며 주님 앞에 엎드립니다. 빈손으로 온 저희를 은혜로 채워 주셨으나, 저희는 그 손을 움켜쥐고 살았습니다. 내밀어야 할 때 뒤로 감추었고, 붙들어 주어야 할 때 뿌리쳤으며, 기도로 모아야 할 때 제 힘만 의지했습니다. 나 자신에게는 너그럽고 이웃에게는 엄격했습니다. 가까운 이의 눈물을 닦아 주지 못했고, 성령께서 하나 되게 하신 것을 지키기보다 제 생각을 앞세웠습니다. 한 해 전 이 자리에서 드린 약속마저 잊고 살았습니다. 주님, 더 나은 사람이 되겠다는 결심으로는 저희를 씻을 수 없습니다. 저희를 위하여 못 박히신 주님의 손만 의지합니다. 보혈로 저희를 씻어 주시고, 움켜쥔 손을 펴서 다시 은혜를 받게 하옵소서. 예수 그리스도의 이름으로 이 참회의 기도를 드립니다. 아멘.</p>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">신앙고백</span>
-            <span class="owho">다같이</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">8</span>
+              <span class="step-name">침묵의 참회</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">주님과 나만이 아는 죄를 고백하며 회개합니다. (침묵)</p>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">영광송</span>
-            <span class="owho">다같이</span>
-            <span class="odetail">258장</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">9</span>
+              <span class="step-name">사함의 확인</span>
+              <span class="step-who">인도자와 회중</span>
+            </div>
+            <div class="pblock" id="p-saham">
+              <p class="say"><span class="role">인도자</span><span class="txt">“그러므로 이제 그리스도 예수 안에 있는 자에게는 결코 정죄함이 없나니 이는 그리스도 예수 안에 있는 생명의 성령의 법이 죄와 사망의 법에서 너를 해방하였음이라” <span class="ref">(롬 8:1-2)</span></span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">아멘. 우리를 용서하신 하나님께 감사드립니다.</span></p>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">기도</span>
-            <span class="odetail odetail-list">① 소완석 안집 <i>·</i> ② 서용주 권사 <i>·</i> ③ 홍성면 장로</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">10</span>
+              <span class="step-name">영상으로 드리는 감사</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">‘그 손’ / 2026 광양교회 이야기</p>
+            <div class="pblock" id="p-yeongsang">
+              <p class="ptext">“내가 너를 내 손바닥에 새겼고 너의 성벽이 항상 내 앞에 있나니” <span class="ref">(사 49:16)</span></p>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">찬송</span>
-            <span class="owho">다같이</span>
-            <span class="odetail">550장</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">11</span>
+              <span class="step-name">점등</span>
+              <span class="step-who">맡은이</span>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">봉헌·기도</span>
-            <span class="owho">다같이</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">12</span>
+              <span class="step-name">은혜의 고백</span>
+              <span class="step-who">인도자와 회중</span>
+            </div>
+            <div class="pblock" id="p-eunhye">
+              <p class="say"><span class="role">인도자</span><span class="txt">지난 한 해, 우리의 손을 붙드신 분은 누구이십니까?</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">못 자국 난 손으로 우리를 붙드신 예수 그리스도이십니다.</span></p>
+              <p class="say"><span class="role">인도자</span><span class="txt">우리가 함께 지나온 모든 날은 무엇이었습니까?</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">하나님의 은혜였습니다. 주 안에서 우리를 하나 되게 하신 은혜였습니다.</span></p>
+              <p class="say"><span class="role">다같이</span><span class="txt">“주 우리 하나님의 은총을 우리에게 내리게 하사 우리의 손이 행한 일을 우리에게 견고하게 하소서 우리의 손이 행한 일을 견고하게 하소서” <span class="ref">(시 90:17)</span> 아멘.</span></p>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">환영·소식</span>
-            <span class="owho">위임목사</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">13</span>
+              <span class="step-name">감사의 찬송</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">430장 / 주와 같이 길 가는 것</p>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">성경봉독</span>
-            <span class="owho">김성인 청년</span>
-            <span class="odetail">이사야 61:10~62:3 <span class="dim">(구.1043)</span></span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">14</span>
+              <span class="step-name">신앙고백</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">사도신경</p>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true"></span>
-            <span class="oname">찬양</span>
-            <span class="odetail odetail-list">① 은혜 <span class="dim">(호산나)</span> <i>·</i> ② 거룩 거룩하신 주 <span class="dim">(할렐루야)</span></span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">15</span>
+              <span class="step-name">함께드리는 기도</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <div class="pblock" id="p-hamkke">
+              <p class="ptext">저희의 모든 날을 손에 쥐고 계신 하나님 아버지! 한 해의 끝에서 저희가 드릴 말씀은 감사뿐입니다. 이름 없이 교회를 쓸고 닦은 손, 눈물로 새벽을 깨운 손, 이웃 교회의 지붕을 고치고 먼 땅의 아이들을 안아 준 손, 그 모든 손을 주님께서 붙들어 주셨습니다. 기쁜 날에는 함께 웃게 하셨고, 아픈 날에는 곁에 계셨습니다. 사랑하는 이를 먼저 주님 품에 보내고 그리움으로 이 밤을 맞은 가정을 위로하시고, 병상과 일터와 먼 곳에 있는 이들에게 주님의 평안을 내려 주옵소서. 이 나라와 민족에 정의와 화평을 주시고, 전쟁과 재난으로 우는 이들의 눈물을 닦아 주옵소서. 이제 저희의 앞날을 주님의 손에 맡깁니다. 저희가 주님을 붙드는 힘이 아니라, 주님께서 저희를 붙드시는 힘으로 새해의 문에 들어서게 하옵소서. 예수 그리스도의 이름으로 기도드립니다. 아멘.</p>
+            </div>
           </li>
-          <li class="ord ord-sermon">
-            <span class="oname">말씀선포</span>
-            <span class="owho">위임목사</span>
-            <span class="odetail">“그리스도인으로 살아가기”</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">16</span>
+              <span class="step-name">대표기도</span>
+              <span class="step-who">장근창 은퇴장로</span>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true">※</span>
-            <span class="oname">파송의 찬양</span>
-            <span class="owho">다같이</span>
-            <span class="odetail">주기도송</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">17</span>
+              <span class="step-name">말씀봉독</span>
+              <span class="step-who">설교자</span>
+            </div>
+            <p class="step-detail">시 31:14-16</p>
+            <div class="pblock" id="p-malsseum">
+              <p class="ptext">“여호와여 그러하여도 나는 주께 의지하고 말하기를 주는 내 하나님이시라 하였나이다 나의 앞날이 주의 손에 있사오니 내 원수들과 나를 핍박하는 자들의 손에서 나를 건져 주소서 주의 얼굴을 주의 종에게 비추시고 주의 사랑하심으로 나를 구원하소서”</p>
+            </div>
           </li>
-          <li class="ord">
-            <span class="stand" aria-hidden="true">※</span>
-            <span class="oname">축도</span>
-            <span class="owho">위임목사</span>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">18</span>
+              <span class="step-name">찬양</span>
+              <span class="step-who">할렐루야</span>
+            </div>
+            <p class="step-detail">주의 은혜라</p>
           </li>
+
+          <li class="step step-sermon">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">19</span>
+              <span class="step-name">말씀선포</span>
+              <span class="step-who">윤영범 목사</span>
+            </div>
+            <p class="sermon-title"><span class="q">“</span>나의 앞날이 주의 손에<span class="q">”</span></p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">20</span>
+              <span class="step-name">침묵 속의 기도</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">- 한 해를 마무리하는 마음으로 / 한 해를 시작하는 마음으로 -</p>
+          </li>
+
         </ol>
-        <p class="legend"><span class="stand-inline" aria-hidden="true">※</span> 표시는 일어나서 드리는 순서입니다.</p>
       </article>
-
-      <!-- 고백의 기도 전문 -->
-      <article class="prayer-card" id="prayer" aria-labelledby="h-prayer">
-        <header class="prayer-head">
-          <h3 id="h-prayer">고백의 기도</h3>
-          <span class="pill-soft">다같이</span>
-        </header>
-        <p class="prayer-text">하나님 아버지, 죄와 사망에 허덕이던 우리를 위해 예수님을 이 땅에 보내주시고, 우리를 구원해주시니 감사합니다. 하나님께서 우리에게 얼마나 큰 은혜를 주셨는지 잘 알면서도 하나님을 기뻐하지 못하고 즐거워하지 않으면서 살았습니다. 기쁨과 즐거움과 만족을 세상에서 구했으며, 이 땅의 공의로운 삶에는 무감각했습니다. 예수님이라는 귀한 복음을 꼭 필요한 자들에게 전하지 못했습니다. 이 시간 우리의 죄와 허물을 고백하고 회개하오니 우리를 깨끗하게 씻어주시고 성령으로 새롭게 하소서.</p>
-      </article>
-
-      <!-- 주일오후 · 수요 · 금요예배 -->
-      <h3 class="subhead">주일오후 · 수요 · 금요예배</h3>
-      <div class="mid-list">
-
-        <article class="card mid-card mid-olive" aria-labelledby="h-afternoon">
-          <header class="mid-head">
-            <h4 id="h-afternoon">주일오후예배</h4>
-            <span class="mid-note">오늘</span>
-          </header>
-          <dl class="kv">
-            <div><dt>인도</dt><dd>윤영범 위임목사</dd></div>
-            <div><dt>기도</dt><dd>박미은 권사</dd></div>
-            <div><dt>찬송</dt><dd>323, 325장</dd></div>
-            <div><dt>성경</dt><dd>눅 17:7~10</dd></div>
-            <div><dt>말씀</dt><dd class="dd-title">「우리는 하여야 할 일을 한 것 뿐이라」</dd></div>
-            <div><dt>특강</dt><dd>문명섭 원로장로</dd></div>
-            <div><dt>축도</dt><dd>위임목사</dd></div>
-          </dl>
-        </article>
-
-        <article class="card mid-card mid-sage" aria-labelledby="h-wed">
-          <header class="mid-head">
-            <h4 id="h-wed">수요기도회</h4>
-            <span class="mid-note">수요일</span>
-          </header>
-          <dl class="kv">
-            <div><dt>인도</dt><dd>김야곱 목사</dd></div>
-            <div><dt>기도</dt><dd>김오임 권사</dd></div>
-            <div><dt>찬송</dt><dd>301, 312장</dd></div>
-            <div><dt>성경</dt><dd>룻 3:1~10</dd></div>
-            <div><dt>말씀</dt><dd class="dd-title">「순종」</dd></div>
-            <div><dt>축도</dt><dd>김야곱 목사</dd></div>
-          </dl>
-        </article>
-
-        <article class="card mid-card mid-gold" aria-labelledby="h-fri">
-          <header class="mid-head">
-            <h4 id="h-fri">금요기도회</h4>
-            <span class="mid-note">금요일</span>
-          </header>
-          <p class="friday-theme">성령의 기름부으심과<br>성령이 충만한 기도회</p>
-          <p class="friday-date"><strong>2027년 1월 8일(금)</strong>부터 시작합니다</p>
-        </article>
-
-      </div>
     </section>
 
-    <!-- ══════════ 교회 소식 ══════════ -->
-    <section class="section" id="news" aria-labelledby="h-news">
-      <div class="sec-head">
-        <p class="eyebrow">Church News</p>
-        <h2 id="h-news">교회 소식</h2>
-        <p class="sec-sub">2026년 12월 27일 · 대림절 네 번째 주일</p>
-      </div>
+    <!-- ══════════ 2부 영신예배 (소책자 3쪽 상단) ══════════ -->
+    <section class="section" id="yeongsin" aria-labelledby="h-yeongsin">
+      <header class="part-head">
+        <p class="eyebrow">Part 2 · 2027. 1. 1</p>
+        <h2 id="h-yeongsin">2부 영신예배</h2>
+        <p class="part-meta">
+          <span>2027년 1월 1일 0시</span>
+          <span class="gold">인도: 윤영범 목사</span>
+        </p>
+      </header>
 
-      <div class="news-stack">
+      <article class="card order-card" aria-label="2부 영신예배 순서">
+        <ol class="order">
 
-        <article class="card news-card" aria-labelledby="h-news-worship">
-          <h3 class="news-cat" id="h-news-worship">예배</h3>
-          <ul class="news-list">
-            <li>
-              <p class="ni-title">송구영신예배</p>
-              <p class="ni-body">31일(목) 오후 11시 <span class="ni-note">· 오후 10시 30분부터 찬양 시작</span></p>
-            </li>
-            <li>
-              <p class="ni-title">교회학교 졸업&amp;수료예배</p>
-              <p class="ni-body">27일(주) 2부예배 <span class="ni-note">· 대예배실</span></p>
-            </li>
-            <li>
-              <p class="ni-title">연말특강</p>
-              <p class="ni-body">27일(주) 오후예배 <span class="ni-note">· 강사: 문명섭 원로장로</span></p>
-            </li>
-            <li>
-              <p class="ni-title">금요기도회</p>
-              <p class="ni-body">2027년 1월 8일(금)부터 시작합니다</p>
-            </li>
-          </ul>
-        </article>
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">1</span>
+              <span class="step-name">타종</span>
+              <span class="step-who">원로장로</span>
+            </div>
+            <p class="step-detail">문명섭ㆍ윤제선</p>
+          </li>
 
-        <article class="card news-card" aria-labelledby="h-news-meet">
-          <h3 class="news-cat" id="h-news-meet">모임</h3>
-          <ul class="news-list">
-            <li>
-              <p class="ni-title">예결산 당회</p>
-              <p class="ni-body">오늘 오후예배 후 <span class="ni-note">· 당회실</span></p>
-            </li>
-            <li>
-              <p class="ni-title">기관 월례회</p>
-              <p class="ni-body">오늘 3부예배 후 <span class="ni-note">· 정한 장소</span></p>
-            </li>
-          </ul>
-        </article>
-
-        <article class="card news-card" aria-labelledby="h-news-notice">
-          <h3 class="news-cat" id="h-news-notice">알림</h3>
-          <ul class="news-list">
-            <li>
-              <p class="ni-title">전자기부금영수증 발급을 위한 동의서</p>
-              <p class="ni-body"><span class="lbl">방법</span>로비에 준비된 동의서 작성 후 제출</p>
-              <p class="ni-body"><span class="lbl">문의</span>김야곱 목사</p>
-            </li>
-            <li>
-              <p class="ni-title">교구·구역명단을 확인해 주십시오</p>
-              <p class="ni-body"><span class="lbl">문의</span>교역자</p>
-            </li>
-            <li>
-              <p class="ni-title">신임제직교육 2차 <span class="ni-note">(차후 개별 연락)</span></p>
-              <p class="ni-body">개인 사정으로 교육에 참여하지 못한 분들은 교역자에게 문의해 주시길 바랍니다.</p>
-            </li>
-          </ul>
-        </article>
-
-        <div class="news-split">
-          <article class="card news-card" aria-labelledby="h-news-coop">
-            <h3 class="news-cat" id="h-news-coop">협조</h3>
-            <ul class="news-list">
-              <li><p class="ni-title">주차 시 차량위원 안내에 협조 부탁드립니다.</p></li>
-            </ul>
-          </article>
-
-          <article class="card news-card" aria-labelledby="h-news-recruit">
-            <h3 class="news-cat" id="h-news-recruit">모집</h3>
-            <ul class="news-list">
-              <li>
-                <p class="ni-title">3040찬양팀 30대 싱어 <span class="ni-note">(2부예배)</span></p>
-                <p class="ni-body">남1, 여1 <span class="ni-note">· 문의: 안지은 전도사</span></p>
-              </li>
-              <li>
-                <p class="ni-title">교회청소 자원하시는 분 신청받습니다</p>
-                <p class="ni-body"><span class="lbl">방법</span>게시판에 있는 “2027년 교회청소 신청”에 원하는 달에 본인 이름을 기입해 주세요.</p>
-              </li>
-            </ul>
-          </article>
-        </div>
-
-        <article class="card news-card" aria-labelledby="h-news-serve">
-          <h3 class="news-cat" id="h-news-serve">섬김의 손길</h3>
-          <ul class="news-list">
-            <li>
-              <p class="ni-title">꽃꽂이</p>
-              <p class="ni-body">김윤배 안집·김오임 권사 가정</p>
-              <p class="ni-body ni-note">범사에 감사, 둘째 아들 군대 잘 다녀오도록</p>
-            </li>
-          </ul>
-        </article>
-
-        <article class="card news-card" aria-labelledby="h-news-obit">
-          <h3 class="news-cat" id="h-news-obit">교우소식</h3>
-          <p class="obit-tag">별세</p>
-          <div class="obit-item">
-            <p class="obit-name"><span class="obit-mark">㉠</span>임종만 안집 부친 <span class="date">26일(토)</span></p>
-            <p class="ni-body"><span class="lbl">조문</span>27일(주) 오후 3시 <span class="ni-note">· 교회 출발</span></p>
-          </div>
-          <div class="obit-item">
-            <p class="obit-name"><span class="obit-mark">㉡</span>최맹남 명권 <span class="date">26일(토)</span></p>
-            <p class="ni-body"><span class="lbl">입관예식</span>27일(주) 오후 3시 30분 <span class="ni-note ni-line">교회 출발 오후 3시 15분</span></p>
-            <p class="ni-body"><span class="lbl">발인예식</span>28일(월) 오전 7시 30분 <span class="ni-note ni-line">교회 출발 오전 7시 15분</span></p>
-          </div>
-          <hr class="soft">
-          <p class="ni-title">사임</p>
-          <p class="ni-body">조서린 청년 <span class="ni-note">(관현악 파트장)</span></p>
-        </article>
-
-        <article class="card family-card" aria-labelledby="h-news-family">
-          <div class="family-head">
-            <h3 class="pill-gold" id="h-news-family">새가족</h3>
-            <span class="family-no">No.55</span>
-          </div>
-          <p class="family-name">박기정</p>
-          <ul class="family-meta">
-            <li><span>구역</span>칠성1</li>
-            <li><span>기관</span>4남</li>
-            <li><span>인도</span>안효민 · 유동엽</li>
-            <li><span>섬김이</span>안효민</li>
-          </ul>
-        </article>
-
-        <article class="card news-card" aria-labelledby="h-news-vote">
-          <h3 class="news-cat" id="h-news-vote">임시 제직회 결의사항</h3>
-          <ol class="vote-list">
-            <li>
-              <p class="ni-title">송보아파트 소송 반환금의 건</p>
-              <p class="ni-body">2천2백만 원을 선교부에서 차입하여 납부하기로 함.</p>
-            </li>
-            <li>
-              <p class="ni-title">송보아파트 시설 보수의 건</p>
-              <p class="ni-body">시설 보수비용 1천만 원을 재선충당금에서 사용하기로 함. <span class="ni-note">(공사 견적 및 세부사항 게시판에 공지)</span></p>
-            </li>
-          </ol>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- ══════════ 2027년 변경사항 ══════════ -->
-    <section class="section" id="change" aria-labelledby="h-change">
-      <div class="change-panel">
-        <p class="change-eyebrow">2027 · What’s New</p>
-        <h2 id="h-change">2027년 변경사항</h2>
-        <p class="change-sub">2027년, 이렇게 달라집니다</p>
-        <ol class="change-list">
-          <li class="ch-item">
-            <span class="ch-num" aria-hidden="true">1</span>
-            <div class="ch-body">
-              <h3>교구 및 구역 재편성</h3>
-              <p>4개 교구에서 <strong>3개 교구</strong>로 <span class="ch-line">실질적으로 모일 수 있는 구역 편성</span></p>
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">2</span>
+              <span class="step-name">새해맞이</span>
+              <span class="step-who">인도자와 회중</span>
+            </div>
+            <div class="pblock" id="p-saehae">
+              <p class="say"><span class="role">인도자</span><span class="txt">밤이 지나고 하나님께서 새날을 여셨습니다. 어제 우리를 붙드신 손이 오늘 우리를 일으키십니다. 이 땅에 복음의 등불을 밝히시고, 눈물의 기도 위에 이곳 광양교회를 세우신 하나님께서 오늘도 살아 일하십니다. 오라, 목마른 영혼들아! 여기 마르지 않는 생명의 샘이 있습니다. 오라, 지치고 곤고한 이들아! 여기 못 자국 난 손으로 우리를 안으시는 주님이 계십니다. 실망한 영혼이 소망을 얻고, 흩어진 마음이 하나가 되며, 닫힌 입술이 찬송으로 열리는 아침입니다. 일어나라, 광양교회여! 빛이 이르렀습니다. 서로의 손을 잡고 2027년의 문으로 함께 들어갑시다.</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">“그런즉 누구든지 그리스도 안에 있으면 새로운 피조물이라 이전 것은 지나갔으니 보라 새 것이 되었도다” <span class="ref">(고후 5:17)</span> 아멘!</span></p>
             </div>
           </li>
-          <li class="ch-item">
-            <span class="ch-num" aria-hidden="true">2</span>
-            <div class="ch-body">
-              <h3>주일오후예배</h3>
-              <p><span class="ch-line">4째 주 · 교구·구역예배 및 모임</span><span class="ch-line">5째 주 · 온세대예배 후 가정모임·동아리모임</span></p>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">3</span>
+              <span class="step-name">새해를 여는 찬송</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">550장 / 시온의 영광이 빛나는 아침</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">4</span>
+              <span class="step-name">교독문</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">94번, 새해 2</p>
+          </li>
+
+          <li class="step step-motto">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">5</span>
+              <span class="step-name">새해의 표어</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <blockquote class="motto">
+              <p class="motto-text"><span class="q">“</span>생명의 하나님,<br>우리를 하나 되게 하소서<span class="q">”</span></p>
+              <p class="motto-ref">(신 30:19-20, 엡 4:1-6)</p>
+            </blockquote>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">6</span>
+              <span class="step-name">신년의 기원</span>
+              <span class="step-who">인도자</span>
             </div>
           </li>
-          <li class="ch-item">
-            <span class="ch-num" aria-hidden="true">3</span>
-            <div class="ch-body">
-              <h3>점심식사</h3>
-              <p><strong>1, 2, 3주</strong>까지만 제공</p>
-            </div>
-          </li>
-          <li class="ch-item">
-            <span class="ch-num" aria-hidden="true">4</span>
-            <div class="ch-body">
-              <h3>주일 1부예배 시간 변경</h3>
-              <p><span class="was">오전 7:30</span><span class="arrow" aria-hidden="true">→</span><strong>오전 7:00</strong></p>
-            </div>
-          </li>
-          <li class="ch-item">
-            <span class="ch-num" aria-hidden="true">5</span>
-            <div class="ch-body">
-              <h3>주일 2부예배</h3>
-              <p><strong>3040 주관</strong>으로 변경 <span class="ch-line">3040찬양팀 신설</span></p>
-            </div>
-          </li>
-          <li class="ch-item">
-            <span class="ch-num" aria-hidden="true">6</span>
-            <div class="ch-body">
-              <h3>헌금함</h3>
-              <p><strong>ㄱㄴ순</strong>으로 배치 <span class="ch-line">(각 교구별)</span></p>
-            </div>
-          </li>
+
         </ol>
-      </div>
-    </section>
-
-    <!-- ══════════ 안내 ══════════ -->
-    <section class="section" id="guide" aria-labelledby="h-guide">
-      <div class="sec-head">
-        <p class="eyebrow">Guide</p>
-        <h2 id="h-guide">안내</h2>
-        <p class="sec-sub">다음 주일 봉사 · 헌금 안내 · 후원 선교</p>
-      </div>
-
-      <h3 class="subhead">다음 주일(1/3) 봉사 · 12월 안내</h3>
-      <article class="card duty-card" aria-label="다음 주일 봉사와 12월 안내">
-        <section class="duty">
-          <h4>기도</h4>
-          <dl class="kv duty">
-            <div><dt>1부</dt><dd>차봉신 안집</dd></div>
-            <div><dt>2부</dt><dd>이철재 은장</dd></div>
-            <div><dt>3부</dt><dd>허명구 장로</dd></div>
-            <div><dt>주일오후</dt><dd>류금숙 권사</dd></div>
-            <div><dt>수요기도회</dt><dd>임영화 권사</dd></div>
-          </dl>
-        </section>
-        <hr class="soft">
-        <section class="duty">
-          <h4>12월 안내</h4>
-          <dl class="kv duty">
-            <div><dt>로비(1층)</dt><dd>김석기 · 박종임 · 이현미</dd></div>
-            <div><dt>대예배실(현관)</dt><dd>김형근 · 문선심 · 김정애</dd></div>
-            <div><dt>대예배실(내부)</dt><dd>윤성남 · 남명희 · 박소영</dd></div>
-            <div><dt>대예배실(4층)</dt><dd>강성애 · 손형숙</dd></div>
-          </dl>
-        </section>
-        <hr class="soft">
-        <section class="duty">
-          <h4>헌금</h4>
-          <dl class="kv duty">
-            <div><dt>1부</dt><dd>기도자</dd></div>
-            <div><dt>2부</dt><dd>김명옥 권사 · 백화정 집사</dd></div>
-            <div><dt>3부</dt><dd>전양현 안집 · 김광진 안집 · 강순심 권사</dd></div>
-          </dl>
-        </section>
       </article>
-
-      <h3 class="subhead">헌금 · 재정 안내</h3>
-      <aside class="privacy-card" aria-label="헌금자 명단 개인정보 보호 안내">
-        <div class="privacy-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.4-2.9 8.2-7 10-4.1-1.8-7-5.6-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.2 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="privacy-body">
-          <h4>헌금자 명단은 공개하지 않습니다</h4>
-          <p>성도님 개인정보 보호를 위해 헌금자 명단은 공개 웹 주보에 싣지 않습니다. 디모데 스마트성도앱 또는 종이 주보에서 확인하실 수 있습니다.</p>
-          <a class="home-link" href="https://www.gwangyang.org" target="_blank" rel="noopener">
-            <span class="home-link-text">
-              <span class="home-link-label">광양교회 홈페이지 바로가기</span>
-              <span class="home-link-url">www.gwangyang.org</span>
-            </span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-      </aside>
-
-      <h3 class="subhead">후원 선교 · 협력 기관</h3>
-      <details class="mission">
-        <summary>
-          <span class="ms-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 2v20M6 8h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </span>
-          <span class="ms-text">
-            <strong>후원 선교 · 협력 기관</strong>
-            <small>해외기념교회지원 · 선교사후원<br>기관선교 · 교회(농어촌)지원</small>
-          </span>
-          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </summary>
-        <div class="mission-body">
-          <section class="m-group">
-            <h4>해외기념교회지원</h4>
-            <ul class="m-list">
-              <li>필리핀선샤인채플 <small>(이광재 - 30주년)</small></li>
-              <li>캄보디아선샤인채플 <small>(장성규 - 36주년)</small></li>
-            </ul>
-          </section>
-          <section class="m-group">
-            <h4>선교사후원</h4>
-            <ul class="m-list">
-              <li>김상우<small>(필리핀)</small></li>
-              <li>이병구<small>(인도)</small></li>
-              <li>이종필<small>(브라질)</small></li>
-              <li>최석봉<small>(캄보디아)</small></li>
-              <li>김일석<small>(우간다)</small></li>
-              <li>박성오, 양성준, 김은지<small>(인도네시아)</small></li>
-              <li>손영대<small>(케냐)</small></li>
-              <li>최윤석<small>(일본)</small></li>
-              <li>권욥<small>(대만)</small></li>
-            </ul>
-          </section>
-          <section class="m-group">
-            <h4>기관선교</h4>
-            <ul class="m-list">
-              <li>광양기독교선교백주년기념관</li>
-              <li>성서신학원</li>
-              <li>척수장애인협회</li>
-              <li>CBS</li>
-              <li>CTS</li>
-              <li>전남동부극동방송</li>
-              <li>총회서부지역농촌선교센터</li>
-              <li>북한장애인선교</li>
-              <li>기독문화선교회</li>
-              <li>광양기독교청년회</li>
-              <li>필리핀어린이간식비</li>
-              <li>캄보디아어린이간식비</li>
-              <li>경목위원회</li>
-            </ul>
-          </section>
-          <section class="m-group">
-            <h4>교회(농어촌)지원</h4>
-            <ul class="m-list">
-              <li>염곡<small>(나인수)</small></li>
-              <li>이든<small>(박성현)</small></li>
-              <li>동반성장<small>(교회자립위)</small></li>
-              <li>광주희망<small>(송진영)</small></li>
-              <li>광주예빛<small>(이정철)</small></li>
-              <li>월룡<small>(이성민)</small></li>
-              <li>열린<small>(김철)</small></li>
-              <li>순천동행<small>(한승용)</small></li>
-              <li>부천장로<small>(최관철)</small></li>
-              <li>삼척세상의빛<small>(신대용)</small></li>
-              <li>경북구산제일<small>(최동영)</small></li>
-              <li>장신<small>(황대근)</small></li>
-              <li>복산<small>(이순길)</small></li>
-              <li>외국인노동자<small>(양현성)</small></li>
-            </ul>
-          </section>
-        </div>
-      </details>
-
     </section>
+
+    <!-- ══════════ 성찬예식과 말씀카드 (소책자 3쪽 하단 ~ 4쪽) ══════════ -->
+    <section class="section" id="seongchan" aria-labelledby="h-seongchan">
+      <header class="part-head">
+        <p class="eyebrow">Part 3 · Holy Communion</p>
+        <h2 id="h-seongchan">성찬예식과 말씀카드</h2>
+        <p class="part-meta">
+          <span>집례자와 회중</span>
+          <span class="gold">2027년 1월 1일 0시</span>
+        </p>
+      </header>
+
+      <article class="card order-card" aria-label="성찬예식과 말씀카드 순서">
+        <ol class="order">
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">1</span>
+              <span class="step-name">성찬에의 초대</span>
+              <span class="step-who">집례자와 회중</span>
+            </div>
+            <div class="pblock" id="p-chodae">
+              <p class="say"><span class="role">집례자</span><span class="txt">새해 첫날 첫 시간, 주님께서 우리를 식탁으로 부르십니다. 이 상은 우리가 차린 상이 아니라 주님께서 자신을 내어 주신 생명의 상입니다. “떡이 하나요 많은 우리가 한 몸이니 이는 우리가 다 한 떡에 참여함이라”<span class="ref">(고전 10:17)</span> 하셨습니다. 세례를 받고 예수 그리스도를 구주로 고백하는 성도들은 기쁨도 아픔도 그대로 안고 이 은혜의 자리로 나아오시기 바랍니다.</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">성부, 성자, 성령 우리 주 하나님께 감사와 존귀와 영광을 드립니다.</span></p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">2</span>
+              <span class="step-name">기원</span>
+              <span class="step-who">집례자와 회중</span>
+            </div>
+            <div class="pblock" id="p-giwon">
+              <p class="say"><span class="role">집례자</span><span class="txt">천지 만물을 지으신 하나님 아버지! 저희를 주님의 형상으로 지으시고, 길 잃은 저희를 찾으시려 독생자를 보내 주신 그 사랑을 찬양합니다.</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">갚을 길 없는 사랑을 받고도 합당하게 살지 못한 저희를 이 식탁에 불러 주시니 감사드립니다. 길이요 진리요 생명이신 주님과 함께 새해의 길을 걷게 하옵소서.</span></p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">3</span>
+              <span class="step-name">성찬찬송</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">198장 / 주 예수 해변서</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">4</span>
+              <span class="step-name">성령임재의 기도</span>
+              <span class="step-who">집례자와 회중</span>
+            </div>
+            <div class="pblock" id="p-seongnyeong">
+              <p class="say"><span class="role">집례자</span><span class="txt">성령 하나님, 이 식탁에 임하옵소서. 떡과 잔을 받는 저희가 믿음으로 그리스도의 몸과 피에 참여하게 하시고, 주님과 하나 되며 서로 하나 되게 하옵소서.</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">창조주 하나님, 지금 저희에게 주의 거룩한 성령을 보내 주옵소서. 아멘.</span></p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">5</span>
+              <span class="step-name">제정사</span>
+              <span class="step-who">집례자와 회중</span>
+            </div>
+            <div class="pblock" id="p-jejeong">
+              <p class="say"><span class="role">집례자</span><span class="txt">“그가 찔림은 우리의 허물 때문이요 그가 상함은 우리의 죄악 때문이라 그가 징계를 받으므로 우리는 평화를 누리고 그가 채찍에 맞으므로 우리는 나음을 받았도다”<span class="ref">(사 53:5)</span> 이 사랑을 기억하게 하시려고 “주 예수께서 잡히시던 밤에 떡을 가지사 축사하시고 떼어 이르시되 이것은 너희를 위하는 내 몸이니 이것을 행하여 나를 기념하라 하시고 식후에 또한 그와 같이 잔을 가지시고 이르시되 이 잔은 내 피로 세운 새 언약이니 이것을 행하여 마실 때마다 나를 기념하라”<span class="ref">(고전 11:23-25)</span> 하셨습니다. 이 신앙의 신비가 크고 놀랍습니다.</span></p>
+              <p class="say"><span class="role">회 중</span><span class="txt">아멘! 주 예수여 오시옵소서.</span></p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">6</span>
+              <span class="step-name">분병 분잔례</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">올해의 말씀받기</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">7</span>
+              <span class="step-name">올해의 찬송 정하기</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">말씀에 맞춰 찬송을 정한 후 조용히 불러봄</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">8</span>
+              <span class="step-name">감사의 기도</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <div class="pblock" id="p-gamsa">
+              <p class="ptext">생명의 하나님! 주님의 몸과 피로 저희를 먹이시고 새 힘을 주시니 감사드립니다. 한 떡을 나눈 저희가 한 몸임을 잊지 않게 하시고, 받은 말씀을 일 년 내내 마음에 품고 살게 하옵소서. 저희의 손을 주님께 드리오니, 이 손으로 떡을 나누고 눈물을 닦으며 화해를 이루게 하옵소서. 이 땅에 주의 평화와 공의가 흐르게 하시고, 저희의 삶이 주님의 나라를 비추는 등불이 되게 하옵소서. 예수님의 이름으로 기도드립니다. 아멘.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">9</span>
+              <span class="step-name">개인, 가정, 교회 한 해의 소원 아뢰기</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">통성기도</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">10</span>
+              <span class="step-name">교회소식</span>
+              <span class="step-who">인도자</span>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">11</span>
+              <span class="step-name">사랑의 찬양</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">당신은 하나님의 언약 안에, 형제의 모습 속에, 축복송</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">12</span>
+              <span class="step-name">결단의 찬양</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">선한 능력으로</p>
+            <p class="step-detail">1944년 12월, 본회퍼 목사가 새해를 앞두고 옥중에서 쓴 시로 만든 찬양</p>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">13</span>
+              <span class="step-name">축도</span>
+              <span class="step-who">윤영범 목사</span>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">14</span>
+              <span class="step-name">송영</span>
+              <span class="step-who">찬양대</span>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-head">
+              <span class="step-no" aria-hidden="true">15</span>
+              <span class="step-name">새해인사</span>
+              <span class="step-who">다같이</span>
+            </div>
+            <p class="step-detail">목회자, 장로, 권사, 안수집사, 내빈, 교우들</p>
+            <div class="pblock" id="p-insi">
+              <p class="ptext">“새해를 맞이하여 하나님의 은혜와 축복이 함께 하시기를 기원합니다”</p>
+            </div>
+          </li>
+
+        </ol>
+      </article>
+    </section>
+
+    <!-- ══════════ 기도문 모음 (본문 안의 기도문으로 바로가기) ══════════ -->
+    <section class="section" id="prayers" aria-labelledby="h-prayers">
+      <header class="part-head">
+        <p class="eyebrow">Prayers</p>
+        <h2 id="h-prayers">기도문 모음</h2>
+        <p class="part-meta">
+          <span>순서에 수록된 전문으로 바로가기</span>
+        </p>
+      </header>
+
+      <article class="card prayer-index" aria-label="기도문 바로가기">
+        <ul>
+          <li>
+            <a href="#p-gangdan">
+              <span class="pi-body">
+                <span class="pi-name">강단점화 교독</span>
+                <span class="pi-preview">“빛이 어둠에 비치되 어둠이 깨닫지 못하더라” (요 1:5)</span>
+              </span>
+              <span class="pi-part">송구</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-chamhoe">
+              <span class="pi-body">
+                <span class="pi-name">참회기도</span>
+                <span class="pi-preview">자비로우신 하나님 아버지! 지난 한 해 저희 손에 맡겨 주신 것들을…</span>
+              </span>
+              <span class="pi-part">송구</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-saham">
+              <span class="pi-body">
+                <span class="pi-name">사함의 확인</span>
+                <span class="pi-preview">“그러므로 이제 그리스도 예수 안에 있는 자에게는… (롬 8:1-2)</span>
+              </span>
+              <span class="pi-part">송구</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-eunhye">
+              <span class="pi-body">
+                <span class="pi-name">은혜의 고백</span>
+                <span class="pi-preview">지난 한 해, 우리의 손을 붙드신 분은 누구이십니까?</span>
+              </span>
+              <span class="pi-part">송구</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-hamkke">
+              <span class="pi-body">
+                <span class="pi-name">함께드리는 기도</span>
+                <span class="pi-preview">저희의 모든 날을 손에 쥐고 계신 하나님 아버지!…</span>
+              </span>
+              <span class="pi-part">송구</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-malsseum">
+              <span class="pi-body">
+                <span class="pi-name">말씀봉독 · 시 31:14-16</span>
+                <span class="pi-preview">“여호와여 그러하여도 나는 주께 의지하고 말하기를…</span>
+              </span>
+              <span class="pi-part">송구</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-saehae">
+              <span class="pi-body">
+                <span class="pi-name">새해맞이</span>
+                <span class="pi-preview">밤이 지나고 하나님께서 새날을 여셨습니다…</span>
+              </span>
+              <span class="pi-part">영신</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-chodae">
+              <span class="pi-body">
+                <span class="pi-name">성찬에의 초대</span>
+                <span class="pi-preview">새해 첫날 첫 시간, 주님께서 우리를 식탁으로 부르십니다…</span>
+              </span>
+              <span class="pi-part">성찬</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-giwon">
+              <span class="pi-body">
+                <span class="pi-name">기원</span>
+                <span class="pi-preview">천지 만물을 지으신 하나님 아버지!…</span>
+              </span>
+              <span class="pi-part">성찬</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-seongnyeong">
+              <span class="pi-body">
+                <span class="pi-name">성령임재의 기도</span>
+                <span class="pi-preview">성령 하나님, 이 식탁에 임하옵소서…</span>
+              </span>
+              <span class="pi-part">성찬</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-jejeong">
+              <span class="pi-body">
+                <span class="pi-name">제정사</span>
+                <span class="pi-preview">“그가 찔림은 우리의 허물 때문이요 그가 상함은… (사 53:5)</span>
+              </span>
+              <span class="pi-part">성찬</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#p-gamsa">
+              <span class="pi-body">
+                <span class="pi-name">감사의 기도</span>
+                <span class="pi-preview">생명의 하나님! 주님의 몸과 피로 저희를 먹이시고…</span>
+              </span>
+              <span class="pi-part">성찬</span>
+              <svg class="pi-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+        </ul>
+      </article>
+    </section>
+
   </main>
 
-  <!-- 푸터: 섬기는 분들 -->
-  <footer class="site-footer" aria-labelledby="h-staff">
-    <div class="sec-head">
-      <p class="eyebrow">Serving Together</p>
-      <h2 id="h-staff">섬기는 분들</h2>
-    </div>
-
-    <div class="staff-card">
-      <h3 class="staff-sub">교역자</h3>
-      <dl class="staff">
-        <div><dt>원로목사</dt><dd>윤태현</dd></div>
-        <div><dt>위임목사</dt><dd>윤영범</dd></div>
-        <div><dt>부목사</dt><dd>김야곱 · 이경주</dd></div>
-        <div><dt>협동목사</dt><dd>김영위<small>(총회농촌선교센터)</small></dd></div>
-        <div><dt>전도사</dt><dd>양형숙</dd></div>
-        <div><dt>교육전도사</dt><dd>안지은</dd></div>
-        <div><dt>찬양전도사</dt><dd>장경옥 · 박근영</dd></div>
-      </dl>
-      <hr class="soft">
-      <h3 class="staff-sub">장로</h3>
-      <dl class="staff">
-        <div><dt>원로장로</dt><dd>문명섭 · 윤제선</dd></div>
-        <div><dt>은퇴장로</dt><dd>강효선 · 이철재 · 조정길 · 이선애 · 장근창 · 이형정</dd></div>
-        <div><dt>시무장로</dt><dd>윤성남 · 김형근 · 김석기 · 이재영 · 임낙범 · 문승우 · 원강연 · 이우인 · 홍성면 · 허명구 · 유동엽 · 김기성 · 한선옥</dd></div>
-      </dl>
-    </div>
-
+  <!-- 푸터 -->
+  <footer class="site-footer">
     <div class="footer-info">
+      <svg class="footer-flame" viewBox="0 0 40 56" aria-hidden="true">
+        <path d="M20 4c6.5 9.5 12 14.5 12 25.5a12 12 0 0 1-24 0c0-5.5 2.4-9 5.4-12.6 1 4.2 2.8 6.4 4.8 7.4 0-7 .4-13 1.8-20.3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+      </svg>
       <p class="footer-church">대한예수교장로회 광양교회</p>
       <p class="footer-addr">전남 광양시 광양읍 서평7길 31-1</p>
       <p class="footer-web"><a href="https://www.gwangyang.org" target="_blank" rel="noopener">www.gwangyang.org</a></p>
-      <p class="sample-note">본 페이지는 2026.12.27 주보(.hwp)를 기반으로 제작한 모바일 웹 주보 샘플입니다.</p>
+      <p class="sample-note">본 페이지는 2026–2027 송구영신예배 순서지(인쇄용)를 기반으로 제작한 모바일 웹 순서지입니다.</p>
+      <p class="past-link"><a href="jubo-2026-12-27.html">지난 주보 보기 (2026.12.27)</a></p>
     </div>
   </footer>
 
 </div>
 
-<a class="to-top" id="toTop" href="#worship" aria-label="맨 위로 이동">
+<a class="to-top" id="toTop" href="#top" aria-label="맨 위로 이동">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 
 <script>
 (function () {
-  var ids = ['worship', 'news', 'change', 'guide'];
+  var ids = ['songgu', 'yeongsin', 'seongchan', 'prayers'];
   var links = Array.prototype.slice.call(document.querySelectorAll('.pills a'));
   var secs = ids.map(function (id) { return document.getElementById(id); }).filter(Boolean);
   var bar = document.querySelector('.topbar');
