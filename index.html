@@ -421,22 +421,6 @@ hr.soft{border:0;height:1px;background:var(--line-soft);margin:16px 0}
 }
 .family-meta li span{font-size:.72rem;font-weight:600;color:var(--olive);letter-spacing:.03em}
 
-.vote-list{counter-reset:vote;display:grid;gap:0}
-.vote-list > li{
-  position:relative;padding:10px 0 10px 30px;
-  border-top:1px solid var(--line-soft);counter-increment:vote;
-}
-.vote-list > li:first-child{border-top:0;padding-top:3px}
-.vote-list > li::before{
-  content:counter(vote);
-  position:absolute;left:0;top:11px;
-  width:21px;height:21px;border-radius:50%;
-  display:grid;place-items:center;
-  font-family:var(--serif);font-size:.76rem;font-weight:700;
-  color:var(--olive-deep);background:var(--gold-tint);border:1px solid #e2d3b4;
-}
-.vote-list > li:first-child::before{top:4px}
-
 /* ───────── 안내 (행사 · 봉사 · 헌금 · 선교) ───────── */
 .cal-list{display:block}
 .cal-list li{
@@ -1074,20 +1058,6 @@ details.mission[open] .chev{transform:rotate(180deg)}
             <li><span>인도</span>김승숙</li>
             <li><span>섬김이</span>김승숙</li>
           </ul>
-        </article>
-
-        <article class="card news-card" aria-labelledby="h-news-vote">
-          <h3 class="news-cat" id="h-news-vote">임시 제직회 결의사항</h3>
-          <ol class="vote-list">
-            <li>
-              <p class="ni-title">송보아파트 소송 반환금의 건</p>
-              <p class="ni-body">2천 2백만 원을 선교부에서 차입하여 납부하기로 함.</p>
-            </li>
-            <li>
-              <p class="ni-title">송보아파트 시설 보수의 건</p>
-              <p class="ni-body">시설 보수비용 1천만 원을 재선충당금에서 사용하기로 함. <span class="ni-note">(공사 견적 및 세부사항 게시판에 공지)</span></p>
-            </li>
-          </ol>
         </article>
 
       </div>
